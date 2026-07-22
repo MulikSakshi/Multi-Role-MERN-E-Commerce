@@ -59,26 +59,56 @@ const Home = () => {
 
   return (
     <>
-      {/* Promotional banner */}
-      <div style={{ background: "linear-gradient(135deg, #1f6f5c 0%, #16473b 100%)" }}>
-        <Container className="py-5">
-          <Row className="align-items-center">
-            <Col md={7}>
-              <div className="section-eyebrow text-white-50">New season, new finds</div>
-              <h1 className="display-font text-white mb-3" style={{ fontSize: "2.75rem" }}>
-                Shop from vendors you'll actually trust.
-              </h1>
-              <p className="text-white-50 mb-4" style={{ maxWidth: 480 }}>
-                Every seller on ShopiO is verified and every product is rated by real
-                customers. Browse thousands of items across electronics, fashion, and more.
-              </p>
-              <Link to="/shop" className="btn btn-accent btn-lg">
-                Start shopping
-              </Link>
-            </Col>
-          </Row>
-        </Container>
-      </div>
+            {/* Promotional Banner */}
+<div
+  style={{
+    background: "linear-gradient(135deg, #F8FAFC 0%, #EEF6FF 50%, #FFFFFF 100%)",
+  }}
+>
+  <Container className="py-5">
+    <Row className="align-items-center">
+      <Col md={7}>
+        <span className="badge bg-primary px-3 py-2 mb-3">
+          ✨ New Collection 2026
+        </span>
+
+        <h1
+          className="fw-bold mb-3"
+          style={{ fontSize: "3rem", color: "#1E293B" }}
+        >
+          Shop Your Favorite Products with Confidence
+        </h1>
+
+        <p
+          className="text-secondary mb-4"
+          style={{ maxWidth: "520px", fontSize: "18px" }}
+        >
+          Discover the latest trends, premium brands, and exclusive deals.
+          Enjoy secure shopping, fast delivery, and amazing offers every day.
+        </p>
+
+        <div className="d-flex gap-3">
+          <Link to="/shop" className="btn btn-primary btn-lg px-4">
+            Shop Now
+          </Link>
+
+      
+        </div>
+      </Col>
+
+      <Col md={5} className="text-center">
+        <img
+          src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=700"
+          alt="Shopping"
+          className="img-fluid"
+          style={{
+            maxHeight: "380px",
+            borderRadius: "20px",
+          }}
+        />
+      </Col>
+    </Row>
+  </Container>
 
       <Container className="py-5">
         {loading ? (
